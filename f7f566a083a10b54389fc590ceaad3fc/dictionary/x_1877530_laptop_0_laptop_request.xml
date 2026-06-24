@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="8829e26883a10b54389fc590ceaad311" label="LAPTOP REQUEST" max_length="40" name="x_1877530_laptop_0_laptop_request" type="collection">
+        <element label="Request Number" max_length="40" name="request_number" type="string"/>
+        <element label="Delivery Date" max_length="40" name="delivery_date" type="glide_date"/>
+        <element choice="3" label="Task Status" max_length="40" name="task_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Opened" sequence="0" value="opened"/>
+                <element inactive_on_update="false" label="Completed" sequence="3" value="completed"/>
+                <element inactive_on_update="false" label="Inprocess" sequence="1" value="inprocess"/>
+                <element inactive_on_update="false" label="Hold" sequence="2" value="hold"/>
+            </choice>
+        </element>
+        <element label="Employee Name" max_length="32" name="employee" reference="sys_user" type="reference"/>
+        <element choice="3" label="Laptop Type" max_length="40" name="laptop_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="High Performance Laptop" sequence="3" value="high_performance_laptop"/>
+                <element inactive_on_update="false" label="Testing Laptop" sequence="1" value="testing_laptop"/>
+                <element inactive_on_update="false" label="Developer Laptop" sequence="0" value="developer_laptop"/>
+                <element inactive_on_update="false" label="Business Laptop" sequence="2" value="business_laptop"/>
+            </choice>
+        </element>
+        <element choice="3" label="Approval Status" max_length="40" name="approval_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Not Approved" sequence="1" value="not_approved"/>
+                <element inactive_on_update="false" label="Approved" sequence="0" value="approved"/>
+            </choice>
+        </element>
+        <element label="AI Recimmendation" max_length="40" name="ai_recimmendation" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="DELL" sequence="3" value="$1200.00"/>
+                <element inactive_on_update="false" label="ASUS" sequence="0" value="$1000.00"/>
+                <element inactive_on_update="false" label="IOS" sequence="1" value="$2000.00"/>
+                <element inactive_on_update="false" label="ACER" sequence="2" value="$1500.00"/>
+            </choice>
+        </element>
+        <element label="Justification" max_length="99" name="justification" type="string"/>
+        <element label="Gmail" max_length="40" name="gmail" type="string"/>
+    </element>
+</database>
